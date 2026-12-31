@@ -81,6 +81,16 @@ It's built for **students, job-seekers, and interviewers** who want a transparen
 
 ---
 
+## 📚 Documentation
+
+| Document | Description |
+|---|---|
+| [USER_GUIDE.md](USER_GUIDE.md) | Detailed line-by-line walkthrough of `app.py` — every import, function, and configuration explained |
+| [INTERVIEW_GUIDE.md](INTERVIEW_GUIDE.md) | Interview-ready project explanation: elevator pitch, architecture, design decisions, challenges, trade-offs, sample Q&A |
+| [GITHUB_POST.md](GITHUB_POST.md) | GitHub-ready project announcement (overview, features, quick start, tech stack) |
+
+---
+
 ## 📁 Project Structure
 
 ```
